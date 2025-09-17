@@ -58,13 +58,6 @@ const AboutSection: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <div className="relative overflow-hidden rounded-lg shadow-lg">
-              <img
-                src="/assets/img/Profile_KC.jpeg"
-                alt="KC Kim Profile"
-                className="w-full h-auto object-cover"
-              />
-            </div>
           </motion.div>
 
           <motion.div

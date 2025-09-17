@@ -11,13 +11,8 @@ const HeroSection: React.FC = () => {
   const [isDeleting, setIsDeleting] = useState(false);
 
   const typedTexts = [
-    'an aspiring Data Scientist',
-    'a Data Engineer',
-    'a Husband',
-    'a Paws Daddy',
-    'a Veteran (US and ROK)',
-    'Motivated',
-    'Positive'
+    'a Software Engineer with a passion for building AI products',
+    'a veteran of the US Army and the Republic of Korea Army',
   ];
 
   useEffect(() => {
